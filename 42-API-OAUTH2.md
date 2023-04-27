@@ -6,7 +6,7 @@ The goal here is to properly format the request, in order to make 42 understand 
 
 How to do it step by step?
 1. Go to your intranet, settings, api key, and click create app.
-2. Set the url of your website with the url of your app (for me http://localhost:3000) 
+2. Set the url of your website with the url of your frontend service app (for me http://localhost:3000) 
 3. Set the redirect URI to your backend api request that gonna retrieve the code, to exchange it for the user's access_token. (for me it was: http://localhost:3333/auth/42/callback).
 4. Go to your backend, parse the url to get the code.
 ````javascript
