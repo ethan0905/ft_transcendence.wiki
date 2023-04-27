@@ -23,7 +23,8 @@ const response = await fetch("https://api.intra.42.fr/oauth/token", {
 6. Play with this access_token to get datas about a 42 user (all the routes are here, and simply to use: https://api.intra.42.fr/apidoc)
 7. Use this token to retrieve the concerned user such as his email, his login, his profile picture...
 8. Create the user in the database if it does not exist.
-9. Redirect to /homepage and here you go, you have a fully working connection process!
+9. Store the access_token inside the browser cookie, to be able to access it from your frontend directly.
+10. Redirect to /homepage and here you go, you have a fully working connection process!
 
 ## Documentation
 link to api: https://api.intra.42.fr/apidoc/guides/getting_started
