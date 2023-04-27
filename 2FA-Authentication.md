@@ -6,11 +6,11 @@ We gonna look for the basic verification using Authenticator mobile app, Qr code
 ````javascript
 npm install authenticator --save
 ````
-2. In your frontend service, create a switch button that has 2 states: true or false. Connect it to your database, and ensure that your variable is getting updated properly.
+2. In your frontend service, create a switch button that has 2 states: `true` or `false`. Connect it to your database, and ensure that your variable is getting updated properly.
 It means that if you activate the 2fa, and then logout, you should be able to login and get the switch updated automatically to true.
-3. If the switch is true, call the function to generate the Qr code (could be a button for example).
-4. Scan the code with you Authenticator app, a new temporary code should be displayable.
-5. To do the verification stuff, create a new request called verify2FA(), which gonna get the code the user entered + the user's two factor secret that you generated previously. The verify() function gonna compare the datas, and return true or false, depending on if the code was valid or not.
+3. If the switch is `true`, call the function to generate the Qr code (could be a button for example).
+4. Scan the code with you Authenticator app, a new `temporary code` should be displayable.
+5. To do the verification stuff, create a new request called `verify2FA()`, which gonna get the code the user entered + the user's `two factor secret` that you generated previously. The `verify()` function gonna compare the datas, and return `true` or `false`, depending on if the code was valid or not.
 ````javascript
 return authenticator.verify({
   token: twoFACode, // the code the user enters
