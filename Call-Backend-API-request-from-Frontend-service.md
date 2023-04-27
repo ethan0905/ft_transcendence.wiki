@@ -29,13 +29,13 @@ The response would be:
     "result": 7
 }
 ````
-### ❔ How do I send a `POST` request to backend ?
+### ❔ How do I send a `POST` request to backend from the frontend service?
 There are several ways to send a `POST` request to a backend, depending on your use case and the tools you have available.
-  1) From bash using curl cmd:
+  1) From bash using curl cmd (this one is from the command line):
 ````bash
 curl -X POST -H "Content-Type: application/json" -d '{"num1":3,"num2":4}' http://localhost:3000/calculator/add`
 ````
-  3) javascript: 
+  2) javascript (this one could be from the frontend service): 
  ````javascript
  fetch('http://localhost:3000/calculator/add', {
   method: 'POST',
