@@ -25,4 +25,5 @@ const response = await fetch("https://api.intra.42.fr/oauth/token", {
 8. Create the user in the database if it does not exist.
 9. Redirect to /homepage and here you go, you have a fully working connection process!
 
+## Documentation
 link to api: https://api.intra.42.fr/apidoc/guides/getting_started
