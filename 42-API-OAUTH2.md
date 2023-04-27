@@ -9,6 +9,9 @@ How to do it step by step?
 2. Set the url of your website with the url of your app (for me http://localhost:3000) 
 3. Set the redirect URI to your backend api request that gonna retrieve the code, to exchange it for the user's access_token. (for me it was: http://localhost:3333/auth/42/callback).
 4. Go to your backend, parse the url to get the code.
+````javascript
+const code = req.query.code as string;
+````
 5. Exchange this code for an access token using the method POST:
 ````javascript
 const response = await fetch("https://api.intra.42.fr/oauth/token", {
