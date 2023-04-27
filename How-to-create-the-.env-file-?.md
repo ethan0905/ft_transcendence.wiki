@@ -33,3 +33,21 @@ API42_CLIENT_SECRET="myclientsecret"
 # Example: for me, it was to my backend request: http://localhost:3333/auth/42/callback
 API42_REDIRECT_URI="where_i_want_the_callback_to_go_after_connection"
 ````
+
+## How to use env variables in my backend?
+1. Install the packages:
+```
+$ npm i --save @nestjs/config
+```
+2. Import the module in your code
+3. Call the var using:
+````javascript
+process.env.API42_CLIENT_SECRET;
+````
+
+## How to use env variables in my frontend?
+1. Depending on your app, it could be different. But the logic is the same to the `backend`. Let's say I am using React. The only difference would be that my `env` variables must start with `REACT_APP_` in order to make react recognize them.
+
+## Documentation
+how to import the module in my nestjs: https://docs.nestjs.com/techniques/configuration
+how to use env var in react: https://create-react-app.dev/docs/adding-custom-environment-variables/
