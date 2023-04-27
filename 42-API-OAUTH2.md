@@ -1,10 +1,10 @@
-How does the 42 api works?
+## How does the 42 api works?  
 42 handles the access_token creation that you gonna be able to use to retrieves datas on any 42 users (example: his email, login, intranet level, coalition...).
 42 also handles the redirection to any Url you want (it could also be: yourfavoritewebsite.com)
 
 The goal here is to properly format the request, in order to make 42 understand it, and give us the corrects informations about the recently logged user.
 
-How to do it step by step?
+## How to do it step by step?
 1. Go to your intranet, settings, api key, and click create app.
 2. Set the url of your website with the url of your frontend service app (for me http://localhost:3000) 
 3. Set the redirect URI to your backend api request that gonna retrieve the code, to exchange it for the user's access_token. (for me it was: http://localhost:3333/auth/42/callback).
