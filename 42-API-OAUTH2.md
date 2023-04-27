@@ -1,1 +1,25 @@
-[FILL THIS]
+How does the 42 api works?
+42 handles the access_token creation that you gonna be able to use to retrieves datas on any 42 users (example: his email, login, intranet level, coalition...).
+42 also handles the redirection to any Url you want (it could also be: yourfavoritewebsite.com)
+
+The goal here is to properly format the request, in order to make 42 understand it, and give us the corrects informations about the recently logged user.
+
+How to do it step by step?
+1. Go to your intranet, settings, api key, and click create app.
+2. Set the url of your website with the url of your app (for me http://localhost:3000) 
+3. Set the redirect URI to your backend api request that gonna retrieve the code, to exchange it for the user's access_token. (for me it was: http://localhost:3333/auth/42/callback).
+4. Go to your backend, parse the url to get the code.
+5. Exchange this code for an access token using the method POST:
+````javascript
+		  const response = await fetch("https://api.intra.42.fr/oauth/token", {
+			method: "POST",
+			headers: { "Content-Type": "application/x-www-form-urlencoded" },
+			body: `grant_type=authorization_code&client_id=${process.env.API42_CLIENT_ID}&client_secret=${process.env.API42_CLIENT_SECRET}&code=${req}&redirect_uri=${process.env.API42_REDIRECT_URI}`,
+		  });
+````
+6. Play with this access_token to get datas about a 42 user (all the routes are here, and simply to use: https://api.intra.42.fr/apidoc)
+7. Use this token to retrieve the concerned user such as his email, his login, his profile picture...
+8. Create the user in the database if it does not exist.
+9. Redirect to /homepage and here you go, you have a fully working connection process!
+
+link to api: https://api.intra.42.fr/apidoc/guides/getting_started
