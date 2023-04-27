@@ -1,3 +1,5 @@
+I followed a 3-4 hours tutorial that made me understood the basic concept of backend and database management. Here is the link: https://www.youtube.com/watch?v=GHTA143_b-s
+
 For backend, you can use Postman to test your api request. I am using Insomnia which is more minimalist and pleasant to use.  
 https://insomnia.rest/download  
 
