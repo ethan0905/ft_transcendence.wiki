@@ -1,2 +1,31 @@
-Execute the `make env` command, and fill the required fields with your `UID` and `Secret ID` from the 42 intranet.  
-The .env file gonna be generated inside ft_transcendance/backend/env/.env
+Depending on your app, you could need more or less datas that must stay away from public github repositories. The more sensitives one are:
+1. API keys
+2. Secrets
+
+For easier usage, it could also be interesting using env variables for urls and macros.
+
+## How to write my .env file for 42 auth?
+````env
+DATABASE_NAME="postgres"
+DATABASE_PORT="5432"
+
+POSTGRES_USER="esafar"
+POSTGRES_PASSWORD="strongpassword"
+POSTGRES_DB="postgresdatabase"
+
+DATABASE_URL="postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${DATABASE_NAME}:${DATABASE_PORT}/${POSTGRES_DB}?schema=public"
+JWT_SECRET='mysupersecret'
+
+FRONTEND_URL="http://localhost:3000"
+BACKEND_URL="http://localhost:3333"
+SOCKET_URL="http://localhost:3080"
+GAME_URL="http://localhost:4343"
+
+# This is the redirect URI found in my 42 intranet, where the app was created
+# You can simply copy past it
+API42_REACT_APP_URL="https://api.intra.42.fr/oauth/authorize?client_id=myclientid&redirect_uri=myredirecturi&response_type=code"
+
+API42_CLIENT_ID="myclientid"
+API42_CLIENT_SECRET="myclientsecret"
+API42_REDIRECT_URI="where_i_want_the_callback_to_go_after_connection"
+````
