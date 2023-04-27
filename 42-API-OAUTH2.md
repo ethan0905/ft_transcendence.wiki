@@ -11,11 +11,11 @@ How to do it step by step?
 4. Go to your backend, parse the url to get the code.
 5. Exchange this code for an access token using the method POST:
 ````javascript
-		  const response = await fetch("https://api.intra.42.fr/oauth/token", {
-			method: "POST",
-			headers: { "Content-Type": "application/x-www-form-urlencoded" },
-			body: `grant_type=authorization_code&client_id=${process.env.API42_CLIENT_ID}&client_secret=${process.env.API42_CLIENT_SECRET}&code=${req}&redirect_uri=${process.env.API42_REDIRECT_URI}`,
-		  });
+const response = await fetch("https://api.intra.42.fr/oauth/token", {
+	method: "POST",
+	headers: { "Content-Type": "application/x-www-form-urlencoded" },
+	body: `grant_type=authorization_code&client_id=${process.env.API42_CLIENT_ID}&client_secret=${process.env.API42_CLIENT_SECRET}&code=${req}&redirect_uri=${process.env.API42_REDIRECT_URI}`,
+	});
 ````
 6. Play with this access_token to get datas about a 42 user (all the routes are here, and simply to use: https://api.intra.42.fr/apidoc)
 7. Use this token to retrieve the concerned user such as his email, his login, his profile picture...
