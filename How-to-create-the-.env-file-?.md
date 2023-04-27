@@ -14,6 +14,7 @@ POSTGRES_PASSWORD="strongpassword"
 POSTGRES_DB="postgresdatabase"
 
 DATABASE_URL="postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${DATABASE_NAME}:${DATABASE_PORT}/${POSTGRES_DB}?schema=public"
+# If you are generating JsonWeb Tokens
 JWT_SECRET='mysupersecret'
 
 FRONTEND_URL="http://localhost:3000"
