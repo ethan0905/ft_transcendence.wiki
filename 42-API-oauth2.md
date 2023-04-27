@@ -4,6 +4,13 @@
 
 The goal here is to properly format the request, in order to make 42 understand it, and give us the corrects informations about the recently logged user.
 
+## What is an access_token and a refresh_token? What are they used for?
+An access token is a security token that is issued to an authenticated user after they successfully log in to a system. It's a credential that is used to authenticate the user for future requests to the system. Access tokens are usually short-lived and are issued for a specific purpose and a limited period of time. When the access token expires, the user must authenticate again to obtain a new token.
+
+On the other hand, a refresh token is a special type of token that is used to obtain a new access token after the current one has expired. Refresh tokens are typically long-lived and are issued alongside the initial access token. When the access token expires, the user can present the refresh token to the authentication server to obtain a new access token without having to re-enter their credentials.
+
+Access tokens and refresh tokens are commonly used in web applications to authenticate users and manage their access to protected resources. They help to prevent unauthorized access to sensitive data by ensuring that only authenticated users with valid credentials can access the resources.
+
 ## How to do it step by step?
 1. Go to your intranet, settings, api key, and click create app.
 2. Set the url of your website with the url of your frontend service app (for me http://localhost:3000) 
