@@ -32,3 +32,4 @@ const otpAuthUrl = authenticator.keyuri(user.email, 'Konoha Pong', secret);
 ````javascript
 return toDataURL(otpAuthUrl);
 ````
+4. Copy the url, and past it to your navigator. Here you generated your first QR code, congrats!
