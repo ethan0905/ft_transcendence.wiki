@@ -4,12 +4,6 @@
 
 The goal here is to properly format the request, in order to make 42 understand it, and give us the corrects informations about the recently logged user.
 
-
-tes
-*** test 1
-t
-
-
 ## How to do it step by step?
 1. Go to your intranet, settings, api key, and click create app.
 2. Set the url of your website with the url of your frontend service app (for me http://localhost:3000) 
