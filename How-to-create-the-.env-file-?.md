@@ -25,8 +25,11 @@ GAME_URL="http://localhost:4343"
 # This is the redirect URI found in my 42 intranet, where the app was created
 # You can simply copy past it
 API42_REACT_APP_URL="https://api.intra.42.fr/oauth/authorize?client_id=myclientid&redirect_uri=myredirecturi&response_type=code"
-
+# You can simply copy past it
 API42_CLIENT_ID="myclientid"
+# You can simply copy past it
 API42_CLIENT_SECRET="myclientsecret"
+# You enters here where you want your connection with 42 account to redirect you
+# Example: for me, it was to my backend request: http://localhost:3333/auth/42/callback
 API42_REDIRECT_URI="where_i_want_the_callback_to_go_after_connection"
 ````
