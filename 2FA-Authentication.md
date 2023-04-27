@@ -20,16 +20,15 @@ return authenticator.verify({
 6. Finish cleaning up your routes, creation the proper redirection, and here you go, your 2FA is working!
 
 ## How to generate the QR Code?
-1. Install authenticator library
-2. Generate the secret using the generateSecret() function:
+1. Generate the `secret` using the `generateSecret()` function:
 ````javascript
 const secret = authenticator.generateSecret();
 ````
-3. Generate the otpAuthUrl using the keyuri()
+2. Generate the `otpAuthUrl` using the `keyuri()`
 ````javascript
 const otpAuthUrl = authenticator.keyuri(user.email, 'Konoha Pong', secret);
 ````
-4. Generate the QRCode url using toDataUrl() function
+3. Generate the `QRCode url` using `toDataUrl()` function
 ````javascript
 return toDataURL(otpAuthUrl);
 ````
