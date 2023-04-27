@@ -33,3 +33,8 @@ const otpAuthUrl = authenticator.keyuri(user.email, 'Konoha Pong', secret);
 return toDataURL(otpAuthUrl);
 ````
 4. Copy the url, and past it to your navigator. Here you generated your first QR code, congrats!
+
+## I want the verification to happens only on the first connection. How to do it?
+1. After the 2fa has been enabled + verified, when the user logout, you gonna redirect him to /2fa/verify page where you gonna ask for his code.
+2. After the verification succeeded, you gonna create a temporary cookie that you gonna store on the user browser, valid for 15min, that gonna allow him to reconnect without having to enter the code again.
+3. Verify if the cookie exist and is valid on each connection.
